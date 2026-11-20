@@ -1,0 +1,20 @@
+{
+  "name": "NaijaWatch",
+  "short_name": "NaijaWatch",
+  "description": "Report crimes, corruption, and emergencies in Nigeria in real time.",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#062411",
+  "theme_color": "#008751",
+  "lang": "en-NG",
+  "icons": [
+    {
+      "src": "/icons/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
